@@ -1,2 +1,5 @@
+THIS BOT DOSE NOT WORK ANYMORE
+
+
 # DUCO-to-BAN-bot
 DUCO to BAN bot
